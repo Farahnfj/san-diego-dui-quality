@@ -1,0 +1,62 @@
+accident_year,jurisdiction,city,coordinate_failure,failures
+2017,3700,ENCINITAS,both_missing,1
+2017,3700,SANTEE,both_missing,1
+2017,3700,VISTA,both_missing,1
+2017,3701,CARLSBAD,both_missing,1
+2017,3702,CHULA VISTA,both_missing,2
+2017,3705,EL CAJON,both_missing,2
+2017,3706,ESCONDIDO,both_missing,1
+2017,3708,LA MESA,both_missing,1
+2017,3710,OCEANSIDE,both_missing,1
+2017,3711,SAN DIEGO,both_missing,15
+2017,9645,SAN DIEGO,both_missing,11
+2017,9650,OCEANSIDE,both_missing,1
+2017,9680,UNINCORPORATED,both_missing,2
+2018,3700,POWAY,both_missing,1
+2018,3701,CARLSBAD,both_missing,1
+2018,3705,EL CAJON,both_missing,1
+2018,3706,ESCONDIDO,both_missing,1
+2018,3709,NATIONAL CITY,both_missing,2
+2018,3710,OCEANSIDE,both_missing,1
+2018,3711,SAN DIEGO,both_missing,26
+2018,9645,NATIONAL CITY,both_missing,1
+2018,9645,SAN DIEGO,both_missing,10
+2018,9645,UNINCORPORATED,both_missing,1
+2018,9650,OCEANSIDE,both_missing,1
+2018,9650,SOLANA BEACH,both_missing,1
+2018,9650,UNINCORPORATED,both_missing,1
+2018,9680,UNINCORPORATED,both_missing,1
+2019,3700,DEL MAR,both_missing,1
+2019,3700,ENCINITAS,both_missing,1
+2019,3700,SAN MARCOS,both_missing,1
+2019,3701,CARLSBAD,both_missing,3
+2019,3702,CHULA VISTA,both_missing,1
+2019,3705,EL CAJON,both_missing,1
+2019,3706,ESCONDIDO,both_missing,1
+2019,3709,NATIONAL CITY,both_missing,1
+2019,3711,SAN DIEGO,both_missing,61
+2019,9645,SAN DIEGO,both_missing,7
+2019,9650,UNINCORPORATED,both_missing,4
+2019,9680,UNINCORPORATED,both_missing,4
+2020,3700,IMPERIAL BEACH,both_missing,1
+2020,3700,VISTA,both_missing,1
+2020,3706,ESCONDIDO,both_missing,1
+2020,3709,NATIONAL CITY,both_missing,11
+2020,3710,OCEANSIDE,both_missing,1
+2020,3711,SAN DIEGO,both_missing,59
+2020,9645,SAN DIEGO,both_missing,9
+2020,9650,UNINCORPORATED,both_missing,1
+2020,9680,EL CAJON,both_missing,1
+2020,9680,UNINCORPORATED,both_missing,1
+2021,3700,DEL MAR,both_missing,1
+2021,3700,ENCINITAS,both_missing,2
+2021,3700,SOLANA BEACH,both_missing,1
+2021,3702,CHULA VISTA,both_missing,1
+2021,3703,CORONADO,both_missing,1
+2021,3706,ESCONDIDO,both_missing,6
+2021,3709,NATIONAL CITY,both_missing,6
+2021,3710,OCEANSIDE,both_missing,2
+2021,3711,SAN DIEGO,both_missing,49
+2021,9645,SAN DIEGO,both_missing,3
+2021,9650,UNINCORPORATED,both_missing,6
+2021,9680,UNINCORPORATED,both_missing,6
