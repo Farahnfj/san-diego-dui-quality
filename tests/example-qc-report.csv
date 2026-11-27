@@ -1,0 +1,16 @@
+check_name,severity,flagged
+collision_counties_missing,error,0
+county_year_reconciliation,error,0
+duplicate_collision_case_id,error,0
+duplicate_tract_geoid,error,0
+excluded_outside_study_period,info,1
+invalid_collision_identity,error,0
+invalid_income,error,0
+invalid_tract_geoid,error,0
+invalid_tract_geometry,error,0
+invalid_year,error,0
+missing_income,warning,1
+missing_or_invalid_coordinates,warning,1
+multiple_tract_matches,warning,1
+no_tract_match,warning,1
+tract_counties_missing,error,0

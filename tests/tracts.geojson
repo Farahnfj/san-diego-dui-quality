@@ -1,0 +1,5 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","properties":{"GEOID":"06073100000"},"geometry":{"type":"Polygon","coordinates":[[[-119,34],[-118,34],[-118,35],[-119,35],[-119,34]]]}},
+{"type":"Feature","properties":{"GEOID":"06073100100"},"geometry":{"type":"Polygon","coordinates":[[[-118,34],[-117,34],[-117,35],[-118,35],[-118,34]]]}},
+{"type":"Feature","properties":{"GEOID":"06073100200"},"geometry":{"type":"Polygon","coordinates":[[[-118,32],[-117,32],[-117,33],[-118,33],[-118,32]]]}}
+]}
